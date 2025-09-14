@@ -1,0 +1,27 @@
+{
+  "name": "secret-note-sharing-application",
+  "version": "1.0.0",
+  "description": "A secure note sharing application with token-based access and encryption",
+  "main": "server/app.js",
+  "scripts": {
+    "start": "cd server && npm start",
+    "dev": "cd server && npm run dev",
+    "install-server": "cd server && npm install",
+    "install-all": "npm run install-server"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "mongodb",
+    "ejs",
+    "encryption",
+    "security",
+    "notes"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/secret-note-sharing-application.git"
+  }
+}

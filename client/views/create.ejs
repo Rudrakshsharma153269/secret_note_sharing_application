@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Secret Note</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <h1><a href="/">Secret Notes</a></h1>
+            <div class="nav-links">
+                <a href="/create" class="active">Create Note</a>
+                <a href="/view">View Note</a>
+            </div>
+        </div>
+    </nav>
+    
+    <main>
+        <div class="container">
+            <h2>Create Secret Note</h2>
+            
+            <% if (message) { %>
+                <div class="message error"><%= message %></div>
+            <% } %>
+            
+            <form action="/create" method="POST" class="note-form">
+                <div class="form-group">
+                    <label for="content">Your Secret Note:</label>
+                    <textarea id="content" name="content" rows="8" placeholder="Enter your secret message here..." required></textarea>
+                </div>
+                
+                <button type="submit" class="btn-primary">Create Secure Note</button>
+            </form>
+            
+            <div class="info">
+                <p><strong>Security Notice:</strong> Your note will be encrypted and can only be accessed with the generated token. Notes auto-delete after 7 days.</p>
+            </div>
+        </div>
+    </main>
+    
+    <script src="/js/app.js"></script>
+</body>
+</html>

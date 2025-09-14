@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Form</title>
+</head>
+<body>
+    <h1>Test Note Creation</h1>
+    <form action="http://localhost:3000/create" method="POST">
+        <textarea name="content" required>Test note content</textarea>
+        <button type="submit">Create Note</button>
+    </form>
+    
+    <script>
+        document.querySelector('form').addEventListener('submit', function(e) {
+            console.log('Form submitted');
+            console.log('Action:', this.action);
+            console.log('Method:', this.method);
+        });
+    </script>
+</body>
+</html>
